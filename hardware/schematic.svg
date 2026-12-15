@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="860" viewBox="0 0 1400 860">
+<title>Invisible Shield circuit schematic</title>
+<desc>Single-cell LiPo to MKR WiFi 1010. Board supply rails feed four modules with common ground. D3 includes a series 300 ohm resistor. D7 closes to ground.</desc>
+<style>
+text{font:22px Arial,sans-serif;fill:#092b32}
+.title{font-size:37px;font-weight:bold}
+.name{font-size:24px;font-weight:bold}
+.small{font-size:19px}
+.mod{stroke:#092b32;stroke-width:3;fill:#eef6f4}
+.wire,.power,.return,.aux{stroke:#007369;fill:none;stroke-width:3;stroke-linejoin:round}
+.power{stroke:#c15a14}
+.aux{stroke:#714fac}
+.return{stroke:#233943}
+.node{fill:#233943}
+</style>
+<rect width="1400" height="860" fill="white"/>
+<text x="52" y="58" class="title">Invisible Shield</text>
+<text x="1348" y="56" text-anchor="end">CASA0016    /    Module schematic</text>
+<rect x="316" y="134" width="345" height="542" class="mod"/>
+<text x="340" y="177" class="name">Arduino MKR WiFi 1010</text>
+<text x="340" y="215" class="small">3.3 V logic</text>
+<text x="340" y="249" class="small">Onboard boost and charger</text>
+<g text-anchor="end">
+<text x="639" y="216">5 V</text>
+<text x="639" y="287">D13 / RX</text>
+<text x="639" y="386">D2</text>
+<text x="639" y="486">D3</text>
+<text x="639" y="586">D4</text>
+<text x="639" y="646">D7</text>
+</g>
+<text x="336" y="326">VCC / 3.3 V</text>
+<text x="336" y="445">BAT+</text><text x="336" y="544">BAT−</text>
+<text x="448" y="654">GND</text>
+<path d="M316 438 H165 V479 M130 479 H200 M146 493 H184 M165 493 V537 H316" class="return"/>
+<text x="107" y="483">+</text><text x="107" y="506">−</text>
+<text x="54" y="355" class="name">LP585460</text>
+<text x="54" y="390">3.7 V, 2,000 mAh</text>
+<path d="M316 319 H238 V102 H847 V360 H970" class="aux"/>
+<text x="575" y="94" style="fill:#714fac">3.3 V</text>
+<path d="M661 209 H915 V560 H970 M915 260 H970 M915 460 H970" class="power"/>
+<g fill="#c15a14"><circle cx="915" cy="260" r="5"/><circle cx="915" cy="460" r="5"/></g>
+<text x="870" y="196" style="fill:#c15a14">5 V</text>
+<path class="wire" d="M661 280 H970 M661 380 H970 M661 480 H716 L726 470 L738 490 L750 470 L762 490 L774 470 L786 490 L796 480 H970 M661 580 H970 M661 640 H736 M736 640 L788 612"/>
+<g stroke="#007369" stroke-width="3" fill="white"><circle cx="736" cy="640" r="5"/><circle cx="801" cy="640" r="5"/></g>
+<text x="755" y="450" text-anchor="middle" class="small">R1   300 Ω</text>
+<text x="695" y="678" class="small">S1   Close to run</text>
+<path d="M806 640 H865 V726 M480 676 V726 H1310 V280 H1250 M1250 380 H1310 M1250 480 H1310 M1250 580 H1310 M865 726 V747 M843 747 H887 M850 755 H880 M857 763 H873" class="return"/>
+<g class="node"><circle cx="1310" cy="380" r="5"/><circle cx="1310" cy="480" r="5"/><circle cx="1310" cy="580" r="5"/><circle cx="865" cy="726" r="5"/></g>
+<text x="910" y="760" class="small">Common ground</text>
+<g class="mod"><rect x="970" y="232" width="280" height="80"/><rect x="970" y="332" width="280" height="80"/><rect x="970" y="432" width="280" height="80"/><rect x="970" y="532" width="280" height="80"/></g>
+<g text-anchor="middle">
+<text x="1110" y="264" class="name">PMS5003</text><text x="1110" y="364" class="name">AM2302</text><text x="1110" y="464" class="name">8 NeoPixels</text><text x="1110" y="564" class="name">SM-S2309S</text>
+</g>
+<g>
+<text x="981" y="263" class="small">1</text><text x="981" y="297" class="small">5 TX</text><text x="1177" y="287" class="small">2 GND</text>
+<text x="981" y="363" class="small">VCC</text><text x="981" y="395" class="small">DATA</text><text x="1192" y="387" class="small">GND</text>
+<text x="981" y="463" class="small">5 V</text><text x="981" y="494" class="small">DIN</text><text x="1192" y="487" class="small">GND</text>
+<text x="981" y="563" class="small">5 V</text><text x="981" y="595" class="small">SIG</text><text x="1192" y="587" class="small">GND</text>
+</g>
+<text x="52" y="812" class="small">Dots mark junctions. Crossings without dots are separate nets. The switch requests standby and leaves the cell connected.</text>
+</svg>

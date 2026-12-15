@@ -1,0 +1,23 @@
+uptime_ms,status,pm1_cf1,pm25_cf1,pm10_cf1,pm1_atm,pm25_atm,pm10_atm,n03,n05,n1,n25,n5,n10,match_per_mille,cf25_over_500,temp_c,rh_pct,power_mode,dial_pm25,pointer_us,aligning,source_reason,hit_streak,frame_age_ms,valid_frames,rejected_frames,sensor_error,counts_saturated,log_dropped
+10506737,NO_FRESH_DATA,,,,,,,,,,,,,,,25.3,42.9,EXTERNAL_5V,,0,0,SENSOR_ERROR,0,,524,196,2,,0
+# PM2.5=-- ug/m3 | NO_FRESH_DATA | match=--/1000 | EXTERNAL_5V | reason=SENSOR_ERROR | purple=3
+10508737,NO_FRESH_DATA,,,,,,,,,,,,,,,20.9,51.8,EXTERNAL_5V,,0,0,SENSOR_ERROR,0,,524,198,2,,0
+# PM2.5=-- ug/m3 | NO_FRESH_DATA | match=--/1000 | EXTERNAL_5V | reason=SENSOR_ERROR | purple=3
+10510737,NO_FRESH_DATA,,,,,,,,,,,,,,,20.9,51.8,EXTERNAL_5V,,0,0,SENSOR_ERROR,0,,524,200,2,,0
+# PM2.5=-- ug/m3 | NO_FRESH_DATA | match=--/1000 | EXTERNAL_5V | reason=SENSOR_ERROR | purple=3
+10512737,NO_FRESH_DATA,,,,,,,,,,,,,,,20.9,51.8,EXTERNAL_5V,,0,0,SENSOR_ERROR,0,,524,202,2,,0
+# PM2.5=-- ug/m3 | NO_FRESH_DATA | match=--/1000 | EXTERNAL_5V | reason=SENSOR_ERROR | purple=3
+10514737,NO_FRESH_DATA,,,,,,,,,,,,,,,21.0,51.7,EXTERNAL_5V,,0,0,SENSOR_ERROR,0,,524,205,2,,0
+# PM2.5=-- ug/m3 | NO_FRESH_DATA | match=--/1000 | EXTERNAL_5V | reason=SENSOR_ERROR | purple=3
+10516737,NO_FRESH_DATA,,,,,,,,,,,,,,,21.0,51.7,EXTERNAL_5V,,0,0,SENSOR_ERROR,0,,524,207,2,,0
+# PM2.5=-- ug/m3 | NO_FRESH_DATA | match=--/1000 | EXTERNAL_5V | reason=SENSOR_ERROR | purple=3
+10518737,NO_FRESH_DATA,,,,,,,,,,,,,,,20.9,51.7,EXTERNAL_5V,,0,0,SENSOR_ERROR,0,,524,209,2,,0
+# PM2.5=-- ug/m3 | NO_FRESH_DATA | match=--/1000 | EXTERNAL_5V | reason=SENSOR_ERROR | purple=3
+10520737,NO_FRESH_DATA,,,,,,,,,,,,,,,20.9,51.6,EXTERNAL_5V,,0,0,SENSOR_ERROR,0,,524,212,2,,0
+# PM2.5=-- ug/m3 | NO_FRESH_DATA | match=--/1000 | EXTERNAL_5V | reason=SENSOR_ERROR | purple=3
+10522737,NO_FRESH_DATA,,,,,,,,,,,,,,,21.0,51.6,EXTERNAL_5V,,0,0,SENSOR_ERROR,0,,524,214,2,,0
+# PM2.5=-- ug/m3 | NO_FRESH_DATA | match=--/1000 | EXTERNAL_5V | reason=SENSOR_ERROR | purple=3
+10524737,NO_FRESH_DATA,,,,,,,,,,,,,,,20.9,51.5,EXTERNAL_5V,,0,0,SENSOR_ERROR,0,,524,216,2,,0
+# PM2.5=-- ug/m3 | NO_FRESH_DATA | match=--/1000 | EXTERNAL_5V | reason=SENSOR_ERROR | purple=3
+10526737,NO_FRESH_DATA,,,,,,,,,,,,,,,21.0,51.5,EXTERNAL_5V,,0,0,SENSOR_ERROR,0,,524,218,2,,0
+# PM2.5=-- ug/m3 | NO_FRESH_DATA | match=--/1000 | EXTERNAL_5V | reason=SENSOR_ERROR | purple=3

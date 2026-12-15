@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.venv/
+build/
+research/vapesense_pms.csv
+*.bin
+*.elf
+~$*
+.DS_Store
+Thumbs.db
