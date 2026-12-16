@@ -8,7 +8,9 @@ In the [vape recording](../media/Vape.mp4) the needle moves and the current ligh
 
 We took 6.0–19.7 seconds from each source, kept real-time playback, stabilised and cropped the view, muted the audio and added captions. The [comparison](../media/Comparison.mp4) aligns the two separate recordings for display. The events were neither simultaneous nor controlled for distance or airflow. The footage does not measure response time from exposure onset.
 
-## How much does the model add?
+The separate [humidifier recording](../media/Humidifier.mp4) shows mist near the device, a rising needle and a change from green to amber. We did not record a controlled distance or a reference concentration for this clip. The preview uses five frames per second. The linked video plays at the original speed without audio.
+
+## What changed in the public data replay?
 
 We used [MohamedZabad/ai-vape-monitor at revision 7454aca](https://github.com/MohamedZabad/ai-vape-monitor/blob/7454aca226ae2501306b751c5f51735a7395414f/data/real_sensor_data.csv). The script fetches and verifies the original CSV separately. We did not redistribute the source dataset.
 
@@ -49,6 +51,12 @@ python tests/wasm.py zig c++
 
 The four simulations cover power transitions, the rolling three-minute history, buffered serial logging and the sketch with simulated peripheral input. The Arduino SAMD 1.8.14 build used 36,840 bytes of program storage and 5,092 bytes of static RAM. Its binary matched the recorded battery demo build, SHA-256 `68e889c4bbad79fc0707d8bb2c17d2584ec56fd805525d4795ec5838fc0ace5f`.
 
-## Next experiment
+## Proposed tests
 
-Keep the current scoring rule fixed. Collect labelled trials in new rooms, recording distance, airflow, cooking method and the full serial stream. Count missed targets, false alerts per hour and time from a known event to the first alert. Compare against a reference instrument and repeat after checking the sensor fault. Measure current at the battery under the same test conditions.
+**Distance and reliability.** First check the intermittent sensor fault. Keep the scoring rule fixed and compare repeated, labelled smoke and vaping events at 0.5, 1, 2 and 3 metres. Treat these as test positions. Record airflow direction, time to first red alert, missed events and gaps in the sensor log. Count false alerts per hour during separate cooking, spray and humidifier trials. Report each condition separately.
+
+**Noticing alerts.** Use simulated events on the same walking route. Alternate which mode participants try first, lights alone or lights plus a short vibration. Compare missed alerts and time to acknowledgement. This separates detection errors from alerts that users overlook.
+
+**Finding a lower reading.** Check the monitors side by side before placing them at different points. Use readings from the same time window and withhold a suggestion when differences are within the variation observed side by side. Compare the portable reading before and after moving, with a stationary monitor to check whether levels fell everywhere.
+
+The current prototype has no vibration motor or location guidance. We also need to measure current under load and time a full battery discharge.
